@@ -1,0 +1,22 @@
+## About This Repository
+Everyone starts somewhere, and this repository brings together the small HTML and CSS projects I built during the early days of my web development journey. When I first began learning, I spent countless hours experimenting with different layouts and designs, uploading each project to its own separate GitHub repository. While those early attempts may look simple or unpolished compared to professional standards today, each one marks an important stepping stone in my growth—consolidated here as a reminder of where I started and how much I have learned along the way.
+
+> Not every project needs to be perfect. Sometimes, the most important thing is simply getting started.
+
+---
+
+## My Projects
+
+- **01. Digital Agency:** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Digital_Agency/)
+- **02. Panda Mart** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Panda-Mart/)
+
+
+---
+
+## A Little Note
+
+These projects may not reflect my current development skills, but they remind me of the curiosity, effort, and excitement I had when I was just getting started. I believe every developer has a starting point, and these little projects are part of mine. Still learning. Still building. Still improving.
+
+**Created by [Kazi Hamim Ahmed](https://github.com/Hamim-200)**
+
+[GitHub](https://github.com/Hamim-200) · [LinkedIn](https://www.linkedin.com/)

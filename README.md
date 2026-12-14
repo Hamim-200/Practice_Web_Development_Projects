@@ -13,6 +13,7 @@ Everyone starts somewhere, and this repository brings together the small HTML an
 - **04. Coffee Shop** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/coffee-shop/)
 - **05. Pin Match** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/pin-matcher/)
 - **06. Temperature Master** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/temperature-hot-master/)
+- **07. Bookshop** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Bookshop/)
 
 
 ---

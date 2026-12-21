@@ -23,6 +23,7 @@ Everyone starts somewhere, and this repository brings together the small HTML an
 - **14. Resturant Website** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Resturant_Website/)
 - **15. Slider** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/fancy-slider/)
 - **16. Phone Hunter** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Phone-hunter/)
+- **17. Choice Your Team** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Team-Choice/)
 
 
 ---

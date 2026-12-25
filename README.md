@@ -22,8 +22,10 @@ Everyone starts somewhere, and this repository brings together the small HTML an
 - **13. To Do List** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/To_Do_List/)
 - **14. Resturant Website** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Resturant_Website/)
 - **15. Slider** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/fancy-slider/)
-- **16. Phone Hunter** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Phone-hunter/)
-- **17. Choice Your Team** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Team-Choice/)
+- **16. Phone Hunter** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Phone-hunter/phone-hunter.html)
+- **17. Choice Your Team** [View Project](https://thunderous-sfogliatella-445baa.netlify.app/)
+- **18. Custome Carousel** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/custome-carousel/)
+- **19. Product Preview Card** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Product-Preview-Card/)
 
 
 ---

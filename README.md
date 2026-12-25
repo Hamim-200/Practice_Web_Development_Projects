@@ -27,6 +27,7 @@ Everyone starts somewhere, and this repository brings together the small HTML an
 - **18. Custome Carousel** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/custome-carousel/)
 - **19. Product Preview Card** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Product-Preview-Card/)
 - **20. QR Code Component** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/qr-code-component/)
+- **21. Money Master** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/money-master/)
 
 
 ---

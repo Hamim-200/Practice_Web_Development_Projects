@@ -33,6 +33,7 @@ Everyone starts somewhere, and this repository brings together the small HTML an
 - **23. Music Player 1** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Music_Player/index.html)
 - **24. Music Player 2** [View Project](https://peaceful-zuccutto-6e95a0.netlify.app/)
 - **25. Biker Zone** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Bikerz_Zone/index.html)
+- **26. Blog Preview card** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/blog-preview-card/index.html)
 
 
 ---

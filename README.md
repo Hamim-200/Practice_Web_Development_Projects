@@ -36,6 +36,9 @@ Everyone starts somewhere, and this repository brings together the small HTML an
 - **26. Blog Preview card** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/blog-preview-card/index.html)
 - **27. Responsive Player Website** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Responsive_Player_website/index.html)
 - **28. Social media** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Social_Media/index.html)
+- **29. Recipe Page** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/recipe-page/index.html)
+- **30. Security Service** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Security_Practice/index.html)
+- **31. Social media** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Shopping-Cart/index.html)
 
 
 ---

@@ -44,6 +44,7 @@ Everyone starts somewhere, and this repository brings together the small HTML an
 - **34. Startup Website** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Startup_Website/index.html)
 - **35. Leader Board** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/leader-board/index.html)
 - **36. Animation Flex Card** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/animation-card/index.html)
+- **37. Calculator** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Calculator/index.html)
 
 
 ---

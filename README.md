@@ -39,6 +39,7 @@ Everyone starts somewhere, and this repository brings together the small HTML an
 - **29. Recipe Page** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/recipe-page/index.html)
 - **30. Security Service** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Security_Practice/index.html)
 - **31. Social media** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Shopping-Cart/index.html)
+- **32. Resturant Website** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Simple_Resturant_Website/Resturant.html)
 
 
 ---

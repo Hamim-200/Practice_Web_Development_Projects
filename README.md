@@ -43,6 +43,7 @@ Everyone starts somewhere, and this repository brings together the small HTML an
 - **33. Donation Landing Page** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Donation_Landing_Page/index.html)
 - **34. Startup Website** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Startup_Website/index.html)
 - **35. Leader Board** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/leader-board/index.html)
+- **36. Animation Flex Card** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/animation-card/index.html)
 
 
 ---

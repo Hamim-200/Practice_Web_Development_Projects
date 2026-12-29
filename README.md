@@ -46,6 +46,9 @@ Everyone starts somewhere, and this repository brings together the small HTML an
 - **36. Animation Flex Card** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/animation-card/index.html)
 - **37. Calculator** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Calculator/index.html)
 - **38. Online Plant Website** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Online_Plant/index.html)
+- **39. Penguin Fashion** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/penguin-fashion/index.html)
+- **40. E-School-Project** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/E-School-Project/index.html)
+- **40. Bank Asia** [View Project](https://hamim-200.github.io/Practice_Web_Development_Projects/Bank_Asia/index.html)
 
 
 ---
